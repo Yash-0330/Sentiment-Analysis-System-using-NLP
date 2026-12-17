@@ -1,6 +1,7 @@
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-spacy
+streamlit>=1.35,<2
+pandas>=2.0,<3
+numpy>=1.26,<3
+scikit-learn>=1.4,<2
+plotly>=5.20,<7
+joblib>=1.3,<2
+datasets>=3,<5
